@@ -1,0 +1,31 @@
+{
+  "name": "order",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "本地 CLI AI 助手（读写文件/写代码/跑 bash/联网搜索/动态长工具）",
+  "bin": {
+    "order": "dist/cli/main.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli/main.ts",
+    "start": "node dist/cli/main.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@mariozechner/pi-agent-core": "0.52.9",
+    "@mariozechner/pi-ai": "0.52.9",
+    "@mariozechner/pi-coding-agent": "0.52.9",
+    "@sinclair/typebox": "^0.34.48",
+    "commander": "^14.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

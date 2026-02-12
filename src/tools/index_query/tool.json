@@ -1,0 +1,19 @@
+{
+  "name": "index_query",
+  "description": "Query repository index",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "q": { "type": "string" },
+      "topK": { "type": "number" }
+    },
+    "required": ["q"]
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "hits": { "type": "array" }
+    },
+    "required": ["hits"]
+  }
+}

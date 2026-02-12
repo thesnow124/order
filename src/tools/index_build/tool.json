@@ -1,0 +1,19 @@
+{
+  "name": "index_build",
+  "description": "Build lightweight repository index",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "root": { "type": "string" }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "indexPath": { "type": "string" },
+      "fileCount": { "type": "number" },
+      "builtAt": { "type": "string" }
+    },
+    "required": ["indexPath", "fileCount", "builtAt"]
+  }
+}

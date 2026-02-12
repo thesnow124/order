@@ -1,0 +1,35 @@
+{
+  "projectRoot": ".",
+  "ai": {
+    "provider": "zai",
+    "model": "glm-4.7",
+    "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+    "thinkingLevel": "medium",
+    "apiKeyEnv": "ZHIPUAI_API_KEY"
+  },
+  "webSearch": {
+    "provider": "serper",
+    "num": 8,
+    "timeoutMs": 20000,
+    "endpoint": "https://google.serper.dev",
+    "apiKeyEnv": "SERPER_API_KEY"
+  },
+  "index": {
+    "enabled": true,
+    "path": ".order/index/repo_index.json"
+  },
+  "python": {
+    "bin": "python3",
+    "defaultTimeoutMs": 120000,
+    "maxTimeoutMs": 600000
+  },
+  "network": {
+    "httpProxy": "http://127.0.0.1:7890",
+    "httpsProxy": "http://127.0.0.1:7890",
+    "allProxy": "http://127.0.0.1:7890"
+  },
+  "logging": {
+    "level": "info",
+    "printRawModelOutput": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "web_search",
+  "description": "Search web via Serper API",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "query": { "type": "string" },
+      "num": { "type": "number" },
+      "type": { "type": "string", "enum": ["search", "news", "images"] }
+    },
+    "required": ["query"]
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "items": { "type": "array" }
+    },
+    "required": ["items"]
+  }
+}
